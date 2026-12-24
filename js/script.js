@@ -42,7 +42,7 @@
     button.addEventListener("click", () => {
       const category = button.dataset.categoryName;
       const message = `Hello Lasons Hardware, I would like to enquire about ${category} and current prices.`;
-      window.open(`https://wa.me/254717994026?text=${encodeURIComponent(message)}`, "_blank", "noopener,noreferrer");
+      window.open(`https://wa.me/254728669409?text=${encodeURIComponent(message)}`, "_blank", "noopener,noreferrer");
     });
   });
 
@@ -126,7 +126,7 @@
       }
 
       const fullMessage = `${enquiryText}\n\nName: ${name}\nPhone: ${phone || "Not provided"}\nEnquiry: ${topic}\nMessage: ${message}`;
-      const whatsappUrl = `https://wa.me/254717994026?text=${encodeURIComponent(fullMessage)}`;
+      const whatsappUrl = `https://wa.me/254728669409?text=${encodeURIComponent(fullMessage)}`;
       const whatsappWindow = window.open(whatsappUrl, "_blank");
       if (whatsappWindow) whatsappWindow.opener = null;
       if (status) {
