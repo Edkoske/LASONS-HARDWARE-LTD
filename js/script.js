@@ -32,6 +32,9 @@
     document.addEventListener("keydown", (event) => {
       if (event.key === "Escape") closeMenu();
     });
+    window.addEventListener("resize", () => {
+      if (window.innerWidth > 820) closeMenu();
+    }, { passive: true });
   }
 
   const enquiryText = "Hello Lasons Hardware, I would like to enquire about your products and current prices.";
@@ -160,7 +163,7 @@
           observer.unobserve(entry.target);
         }
       });
-    }, { threshold: 0.12 });
+    }, { threshold: 0.12, rootMargin: "0px 0px 160px 0px" });
     revealItems.forEach((item) => revealObserver.observe(item));
   } else {
     revealItems.forEach((item) => item.classList.add("is-visible"));
